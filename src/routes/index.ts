@@ -1,4 +1,5 @@
 import { Router } from "express";
+import adminRouter from "./admin.ts";
 import botRouter from "./bot.ts";
 import chatSessionRouter from "./chat-session.ts";
 import healthRouter from "./health.ts";
@@ -11,6 +12,7 @@ router.get("/", (req, res) => {
   res.status(200).json({ message: "hello" });
 });
 
+router.use(adminRouter);
 router.use(botRouter);
 router.use(healthRouter);
 router.use(chatSessionRouter);
