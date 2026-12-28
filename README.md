@@ -52,6 +52,10 @@ pnpm tsx src/scripts/add_resource_from_txt.ts < path/to/content.txt
 | `GET /health` | Check API and database status |
 | `GET /create_chat_session` | Create a chat session |
 | `POST /bot` | Stream an AI SDK chat response |
+| `GET /admin/sessions` | List all sessions, newest first (`limit`, `offset`, `hideEmpty`) |
+| `GET /admin/sessions/:sessionId` | Get one session with all its messages |
+
+The `/admin` endpoints have no authentication yet. Add it before deploying them.
 
 The API limits session creation and bot requests per IP address. It stores only an HMAC hash of the IP for those counters.
 
