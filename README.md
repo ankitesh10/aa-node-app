@@ -1,6 +1,6 @@
 # aa-bot API
 
-Backend for the AI chat assistant on Ankitesh Arora's personal website. It answers recruiter questions using a curated knowledge base and streams responses to the website.
+Backend for the AI chat assistant on Ankitesh Arora's personal website. It shares his background and work with visitors using a curated knowledge base and streams responses to the website.
 
 ## Stack
 
